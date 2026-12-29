@@ -1,25 +1,31 @@
 # Common Goods — Mini Shop
 
-A sample product catalogue with a local demo cart.
+A sample product catalogue with a persistent browser cart and simulated checkout.
+
+## Features
+
+- Browse sample products
+- Add products and increase quantities
+- Remove items and calculate totals
+- Save cart and demo order locally
+- No payment processing
 
 ## Run locally
 
-Open `index.html` in a modern browser. No build step or package installation is required.
+Open `index.html` in a modern browser. No package installation or build step is required.
 
-## Project structure
+## Technology
 
-- `index.html` — semantic page structure
-- `css/style.css` — responsive presentation
-- `js/script.js` — browser-side interactions
+Semantic HTML, project-specific CSS, and beginner-readable vanilla JavaScript. JavaScript handles app logic and state; CSS handles visual design, layout, responsiveness, and interaction styling.
 
-## Data and limitations
+## Data and privacy
 
-This is a front-end demonstration. Browser storage is local to this device and browser. Sample records are fictional; checkout is simulated and no payment is processed. Live API features must be verified before being represented as connected.
+The catalogue and cart are demonstrations. Checkout records a local demo order only; no payment details are collected and no payment is processed.
 
 ## GitHub Pages
 
-Publish from the `main` branch and repository root. All asset paths are relative so the project supports repository subpaths.
+Publish the `main` branch from the repository root in GitHub Pages settings. Asset paths are relative to the repository root, so the project supports repository subpaths.
 
-## License
+## Limitations
 
-Add a license before redistributing this project.
+This is a front-end project. No backend or private credentials are required.
